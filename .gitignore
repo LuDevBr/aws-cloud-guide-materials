@@ -1,0 +1,35 @@
+# Credenciais e segredos: nunca versionar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.ppk
+id_rsa*
+id_ed25519*
+credentials
+credentials.*
+.aws/
+
+# Terraform: state e cache podem conter segredos
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform/
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
